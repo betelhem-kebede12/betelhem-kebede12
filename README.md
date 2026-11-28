@@ -1,16 +1,20 @@
-## Hi there 👋
-
-<!--
-**betelhem-kebede12/betelhem-kebede12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👋 Hi, I'm Betelhem Kebede
+💻 Software Engineering Student | Aspiring Web Developer
+Welcome to my GitHub profile!
+🌱 Currently Learning
+Java
+C++
+HTML
+CSS
+JavaScript
+🚀 My Goals
+Become a professional Web Developer
+Build real-world projects
+Improve my programming skills every day
+🛠️ Tools
+VS Code
+Git
+GitHub
+✨ My Motto
+"Learn, Code, Build, and Grow!"
+Thanks for visiting my profile! 💜
